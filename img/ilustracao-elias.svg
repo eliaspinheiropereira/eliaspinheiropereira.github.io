@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400">
+  <rect width="320" height="400" fill="#DDE5EE"/>
+  <ellipse cx="60" cy="90" rx="90" ry="50" fill="#C5D0DD" opacity=".7"/>
+  <ellipse cx="270" cy="150" rx="80" ry="60" fill="#B9C6D5" opacity=".6"/>
+  <ellipse cx="200" cy="40" rx="110" ry="40" fill="#EEF2F7" opacity=".8"/>
+  <!-- pescoço -->
+  <rect x="133" y="245" width="54" height="70" fill="#B97B52"/>
+  <!-- camiseta -->
+  <path d="M20 400C20 335 78 300 135 294Q160 322 185 294C242 300 300 335 300 400Z" fill="#FFFFFF" stroke="#CBD4DF" stroke-width="2"/>
+  <path d="M135 294Q160 324 185 294" fill="none" stroke="#C3CCD8" stroke-width="5" stroke-linecap="round"/>
+  <!-- orelhas -->
+  <ellipse cx="101" cy="174" rx="10" ry="15" fill="#C98B5E"/>
+  <ellipse cx="219" cy="174" rx="10" ry="15" fill="#C98B5E"/>
+  <circle cx="99" cy="186" r="3.5" fill="#7A4A3A"/>
+  <circle cx="221" cy="186" r="3.5" fill="#7A4A3A"/>
+  <!-- rosto -->
+  <ellipse cx="160" cy="165" rx="58" ry="73" fill="#D39563"/>
+  <!-- barba -->
+  <path d="M102 168C104 200 112 206 124 207C138 200 182 200 196 207C208 206 216 200 218 168C224 228 202 272 160 274C118 272 96 228 102 168Z" fill="#1B1512"/>
+  <!-- boca -->
+  <path d="M138 221Q160 238 182 221Q160 229 138 221Z" fill="#B5705A"/>
+  <path d="M130 214Q145 205 160 211Q175 205 190 214Q175 221 160 217Q145 221 130 214Z" fill="#1B1512"/>
+  <!-- nariz -->
+  <path d="M156 168Q151 188 148 193Q160 200 172 193Q169 188 164 168" fill="none" stroke="#A86B45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cabelo -->
+  <path d="M99 152C90 100 124 78 160 78C196 78 230 100 221 152C214 126 200 113 160 113C120 113 106 126 99 152Z" fill="#1B1512"/>
+  <g fill="#1B1512">
+    <circle cx="108" cy="112" r="16"/><circle cx="126" cy="94" r="16"/><circle cx="148" cy="85" r="16"/>
+    <circle cx="172" cy="85" r="16"/><circle cx="194" cy="94" r="16"/><circle cx="212" cy="112" r="16"/>
+    <circle cx="100" cy="136" r="13"/><circle cx="220" cy="136" r="13"/>
+  </g>
+  <!-- sobrancelhas e olhos -->
+  <path d="M117 143Q137 134 156 142" fill="none" stroke="#1B1512" stroke-width="5" stroke-linecap="round"/>
+  <path d="M164 142Q183 134 203 143" fill="none" stroke="#1B1512" stroke-width="5" stroke-linecap="round"/>
+  <path d="M127 164Q137 159 147 164" fill="none" stroke="#2A1A14" stroke-width="4" stroke-linecap="round"/>
+  <path d="M173 164Q183 159 193 164" fill="none" stroke="#2A1A14" stroke-width="4" stroke-linecap="round"/>
+  <!-- óculos -->
+  <circle cx="137" cy="164" r="24" fill="#BFD6F5" fill-opacity=".25" stroke="#1B1512" stroke-width="5"/>
+  <circle cx="183" cy="164" r="24" fill="#BFD6F5" fill-opacity=".25" stroke="#1B1512" stroke-width="5"/>
+  <path d="M161 162Q160 158 159 162" stroke="#5B5B63" stroke-width="3" fill="none"/>
+  <path d="M112 160L102 158M208 160L218 158" stroke="#1B1512" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124 154Q132 150 142 153M170 153Q178 150 188 154" fill="none" stroke="#6AA7FF" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+</svg>
