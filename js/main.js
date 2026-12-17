@@ -30,7 +30,7 @@
   });
 
   // Destaque do item de menu da seção visível
-  var links = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  var links = Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
   var sections = links
     .map(function (a) { return document.querySelector(a.getAttribute('href')); })
     .filter(Boolean);
